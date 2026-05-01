@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="az">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#f8f6f1" />
+    <title data-i18n="categories.title">fancy paints | Kateqoriyalar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Sora:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-1" aria-hidden="true"></div>
+    <div class="bg-orb orb-2" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a href="index.html" class="logo">Fancy Paint
+      </a>
+      <button class="menu-toggle" data-i18n-aria-label="nav.menu" aria-label="Menyunu ac" aria-expanded="false">Menu</button>
+      <nav class="nav" data-nav>
+        <a href="categories.html" data-i18n="nav.categories">Kateqoriyalar</a>
+        <a href="products.html" data-i18n="nav.products">Məhsullar</a>
+        <a href="news.html" data-i18n="nav.news">Xəbərlər</a>
+        <a href="contact.html" data-i18n="nav.contact">Əlaqə</a>
+        <a href="minimalist.html" data-i18n="nav.minimal">Minimal</a>
+        <div class="lang-switch" aria-label="Language switcher">
+          <button class="lang-btn" data-lang="az" data-i18n="lang.az">AZ</button>
+          <button class="lang-btn" data-lang="ru" data-i18n="lang.ru">RU</button>
+          <button class="lang-btn" data-lang="en" data-i18n="lang.en">EN</button>
+        </div>
+        <a href="products.html" class="btn btn-nav" data-i18n="nav.catalog">Kataloqa keç</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero reveal">
+        <div class="hero-content">
+          <p class="eyebrow" data-i18n="categories.eyebrow">Kateqoriyalar</p>
+          <h1 data-i18n="categories.title">Məhsul seçimini daha rahat edin</h1>
+          <p class="hero-text" data-i18n="categories.text">
+            İstifadə sahəsinə uyğun boya, astar və yardımçı məhsul qruplarını bir səhifədə toplayırıq.
+          </p>
+          <div class="hero-actions">
+            <a href="products.html" class="btn" data-i18n="categories.btn1">Məhsullara keç</a>
+            <a href="contact.html" class="btn btn-ghost" data-i18n="categories.btn2">Məsləhət al</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal">
+        <div class="grid cards-grid">
+          <article class="card"><h3>Su Əsaslı Astar və Boyalar</h3><p>Daxili və xarici məkanlar üçün ekoloji həllər.</p></article>
+          <article class="card"><h3>İstiyə Dayanıqlı Boyalar</h3><p>Yüksək temperatura qarşı davamlı örtüklər.</p></article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p data-i18n="footer.text"> Fancy paints - Səthlərə rəng, layihələrə dəyər.</p>
+      <p data-i18n="footer.copy">Copyright 2026. Bütün hüquqlar qorunur.</p>
+    </footer>
+
+    <script src="i18n.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
